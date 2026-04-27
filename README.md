@@ -33,7 +33,7 @@ docker compose up --build
 
 O banco vai subir com usuario e senha `taskflow`. A API usa `DATABASE_URL` apontando para o servico `db`.
 
-### Endpoints
+#### Endpoints
 - GET /health
 - POST /api/auth/register
 - POST /api/auth/login
